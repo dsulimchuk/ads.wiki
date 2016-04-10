@@ -1,5 +1,5 @@
 #Welcome to the ads wiki!
-These project creates with goal to learn several technologies:
+This project is created with goal to learn several technologies:
 * Spring Boot
 * Spring Security
 * Spring Data
